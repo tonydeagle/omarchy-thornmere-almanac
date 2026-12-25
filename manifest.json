@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "tonydeagle.thornmere",
+  "name": "Thornmere Almanac",
+  "version": "0.7.0",
+  "author": "tonydeagle",
+  "description": "Sunrise, sunset and the season, drawn in ink, with a one-minute animated screensaver",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Thornmere Almanac",
+    "description": "The next sunrise or sunset, and a seasonal landscape",
+    "category": "Time",
+    "allowMultiple": false,
+    "defaultSection": "center"
+  }
+}
